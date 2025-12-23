@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Dò Mìn Đơn Giản</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💣 Game Dò Mìn</h1>
+        </header>
+        
+        <div class="game-controls">
+            <div class="info-box">
+                <div class="info-label">Thời gian:</div>
+                <div class="counter" id="timer">000</div>
+            </div>
+            
+            <div class="info-box">
+                <div class="info-label">Cờ còn lại:</div>
+                <div class="counter" id="flags-count">10</div>
+            </div>
+            
+            <select id="difficulty">
+                <option value="easy">Dễ (9x9, 10 mìn)</option>
+                <option value="medium">Trung bình (16x16, 40 mìn)</option>
+                <option value="hard">Khó (16x30, 99 mìn)</option>
+            </select>
+            
+            <button id="restart-btn" class="btn">Chơi lại</button>
+        </div>
+        
+        <div class="game-board" id="game-board">
+            <!-- Bảng game sẽ được tạo bằng JavaScript -->
+        </div>
+        
+        <div class="instructions">
+            <h3>Hướng dẫn:</h3>
+            <p>• <strong>Click trái</strong> để mở ô</p>
+            <p>• <strong>Click phải</strong> để đặt/gỡ cờ</p>
+            <p>• <strong>Số</strong> chỉ số mìn xung quanh</p>
+        </div>
+        
+        <div id="result-modal" class="modal">
+            <div class="modal-content">
+                <h2 id="result-title">Kết quả</h2>
+                <div class="result-details">
+                    <p>Thời gian: <span id="result-time">000</span> giây</p>
+                    <p>Số mìn: <span id="total-mines">0</span></p>
+                </div>
+                <button id="play-again-btn" class="btn">Chơi lại</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
